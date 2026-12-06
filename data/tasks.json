@@ -69,6 +69,60 @@
       "area": "Catania",
       "priority": "high",
       "status": "open"
+    },
+    {
+      "id": "flight-insurance",
+      "title": "ביטוח טיסה",
+      "area": "Before trip",
+      "priority": "high",
+      "status": "open",
+      "due": "2026-12-13",
+      "details": "לביצוע עד 13.12.2026."
+    },
+    {
+      "id": "currency-order",
+      "title": "הזמנת מט״ח",
+      "area": "Before trip",
+      "priority": "high",
+      "status": "open",
+      "due": "2026-12-13",
+      "details": "לביצוע עד 13.12.2026."
+    },
+    {
+      "id": "online-checkin-return",
+      "title": "צ׳ק אין און ליין לטיסה חזרה",
+      "area": "Before trip",
+      "priority": "high",
+      "status": "open",
+      "due": "2026-12-13",
+      "details": "לביצוע עד 13.12.2026."
+    },
+    {
+      "id": "liberty-late-checkin",
+      "title": "לודא עם מלון ליברטי צ׳ק אין מאוחר",
+      "area": "Before trip",
+      "priority": "high",
+      "status": "open",
+      "due": "2026-12-13",
+      "details": "לביצוע עד 13.12.2026."
+    },
+    {
+      "id": "confirm-tour-francesca",
+      "title": "לודא סיור עם פרנצ׳סקה",
+      "area": "Before trip",
+      "priority": "high",
+      "status": "open",
+      "due": "2026-12-13",
+      "details": "לביצוע עד 13.12.2026."
+    },
+    {
+      "id": "buy-tobacco-ronen",
+      "title": "לקנות טבק לרונן",
+      "area": "Before trip",
+      "priority": "high",
+      "status": "open",
+      "due": "2026-12-13",
+      "details": "לביצוע עד 13.12.2026."
     }
   ]
 }
